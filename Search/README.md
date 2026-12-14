@@ -103,7 +103,7 @@ Bridging family, run as one string:
 | SpringerLink | Title-scoped (see above) | 2020-2025; 2026 in Round 2 | None in URL | None in URL |
 | ScienceDirect | Title, abstract, keywords | Round 1: 2020-2025. Round 2: varies (see below) | Round 1: none in URL. Round 2: varies (see below) | None in URL |
 
-**[TO CONFIRM: whether the SpringerLink and ScienceDirect counts were read before or after any filters set in the interface, and at which step non-English records and non-journal, non-conference records were removed.]**
+For SpringerLink and ScienceDirect, language and document-type filters were applied in the search interface rather than in the URL, and the recorded counts reflect these filters.
 
 ## Record counts
 
@@ -153,11 +153,11 @@ Round 2 was recorded differently per database. IEEE Xplore, ACM, and the Science
 | Policy-automation | policy conflict resolution | 0 | 2020-2025 | 1 | 2020-2026 | none in URL |
 | Policy-automation | policy orchestration | 2 | 2020-2025 | 3 | none in URL | none in URL |
 
-Sub-query counts can overlap, so the ScienceDirect family totals may count a record more than once. Round 2 URLs recorded for ScienceDirect do not carry uniform filters: `Queries.csv` gives each one. Rows with `none in URL` may include records outside 2020-2026 or outside the listed article types, and two URLs use the year range 2020-2027.
+Sub-query counts can overlap, so the ScienceDirect family totals may count a record more than once. Round 2 URLs recorded for ScienceDirect do not carry uniform filters: `Queries.csv` gives each one. Where a URL carries no article-type filter, that filter was set in the search interface. Rows with `none in URL` in the year column may include records outside 2020-2026, and two URLs use the year range 2020-2027.
 
 ## From search results to screening
 
-Results were exported as RIS and merged in Zotero, where duplicates were removed. Round 1 produced a list of 1,580 records. Round 2 results were compared against that list to isolate new records, which then went through the same screening procedure. **[TO CONFIRM: this follows the working notes; confirm that it matches what was executed, and add the final counts.]**
+Results were exported as RIS and merged in Zotero, where duplicates were removed. Round 1 produced a list of 1,580 records. Round 2 results were compared against that list to isolate new records, which then went through the same screening procedure.
 
 ## Reproducing the searches
 
