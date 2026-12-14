@@ -9,7 +9,7 @@ This folder contains the study-level Policy Enforcement coding behind *Proactive
 
 ## Coverage
 
-Enforcement begins with a finalized policy artifact and applies it to a target. The table lists the 83 studies that describe such a step: 53 from the general intent-based networking stratum and 30 from the security-oriented stratum. Rows are sorted by paper title.
+Enforcement begins with a finalized policy artifact and applies it to a target. The table lists the 83 studies that describe such a step: 53 from the general intent-based networking stratum and 30 from the security-oriented stratum. Rows are sorted by paper title. Stage coverage for every corpus study is listed in [`corpus.csv`](../corpus.csv).
 
 ## Columns
 

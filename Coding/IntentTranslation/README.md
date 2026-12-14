@@ -9,7 +9,7 @@ This folder contains the study-level Intent Translation coding behind *Proactive
 
 ## Coverage
 
-The table lists 114 studies: 72 from the general intent-based networking stratum and 42 from the security-oriented stratum. One security study, *A Novel Malicious Intent Detection Approach in Intent-Based Enterprise Networks* (de Trizio et al., CNSM 2024), is omitted because its contribution ends at malicious-intent detection; translation and deployment are delegated to an existing framework and are not described. Rows are sorted by paper title.
+Intent Translation begins with an IR or direct text and ends with a finalized policy artifact ready for a target enforcement point. The table lists the 114 studies that describe such a step: 72 from the general intent-based networking stratum and 42 from the security-oriented stratum. Rows are sorted by paper title. Stage coverage for every corpus study is listed in [`corpus.csv`](../corpus.csv).
 
 ## Columns
 
