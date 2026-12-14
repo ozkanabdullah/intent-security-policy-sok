@@ -7,7 +7,7 @@ This codebook defines the categories and decision rules used to code the corpus 
 | `README.md` | Coding rules, stage boundaries, categories, and table notation |
 | `codebook.csv` | One row per category value, in machine-readable form |
 
-Example studies are BibTeX keys from the paper's survey section. Corpus counts are in the paper's aggregate tables and are not repeated here. The corpus was not independently double-coded, and no inter-coder agreement measure is available.
+Example studies are cited by BibTeX key; [`Coding/corpus.csv`](../Coding/corpus.csv) resolves each key to its paper. Corpus counts are in the paper's aggregate tables and are not repeated here. The corpus was not independently double-coded, and no inter-coder agreement measure is available.
 
 ## General coding rules
 
