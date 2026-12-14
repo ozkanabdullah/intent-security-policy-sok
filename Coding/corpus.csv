@@ -1,0 +1,136 @@
+BibTeX Key,Paper,Intent Capture,Intent Translation,Policy Enforcement,Policy Assurance
+lessi20245g,"5G and Beyond 5G Technologies Enabling Industry 5.0 – Network Applications for Robotics (Lessi et al., Procedia Computer Science 2024)",✓,✓,✓,
+zhang2021conflict,"A Conflict Resolution Scheme in Intent-Driven Network (Zhang et al., IEEE/CIC ICCC 2021)",✓,✓,,
+ribeiro2022deterministic,"A deterministic approach for extracting network security intents (Ribeiro et al., Computer Networks 2022)",,,,
+colaiacomo2025formal,"A Formal Model of Security Capabilities Towards Vendor-Agnostic Channel Protection (Colaiacomo & Basile, IEEE ICCT 2025)",✓,✓,,
+basile2026formal,"A Formal Model of Security Controls' Capabilities and Its Applications to Policy Refinement and Incident Management (Basile et al., IEEE/ACM ToN 2026)",✓,✓,✓,
+detrizio2024novel,"A Novel Malicious Intent Detection Approach in Intent-Based Enterprise Networks (de Trizio et al., CNSM 2024)",✓,,,
+li2023policy,"A Policy Conflict Detection Mechanism for Intent-based Networking (Li, Deng & Zhang, IEEE CCIS 2023)",,,✓,
+dorai2025policydriven,"A Policy-Driven Architecture for Verifiable Geo-Compliance in Programmable Networks (Dorai, IEEE MCSoC 2025)",✓,✓,✓,
+mahmood2026selfcorrecting,"A Self-Correcting Multi-Agent LLM Pipeline for Verified Kubernetes Network Policy (Mahmood & Song, IFIP 2026)",✓,✓,,
+shokouhi2026agentic,"Agentic AI for Intent-driven Optimization in Cell-free O-RAN (Shokouhi & Wong, IEEE ICC 2026)",✓,✓,✓,✓
+yu2026agentic,"Agentic Orchestration for Security Requirement Translation in Next-Generation Private Networks: A Lyapunov-Constrained Multi-Agent Reinforcement Learning Approach (Yu et al., ACM AIAAS 2026)",,✓,,
+khaldi2026agentic,"Agentic-AI Framework for Integrated Design, Implementation, Testing, and Operation of Digital Twin Networks (Khaldi, Lehmann, Ghita & Trick, IEEE OJCOMS 2026)",✓,✓,✓,✓
+chatzistefanidis2026agoran,"AGORAN: An agentic open marketplace for 6G RAN automation (Chatzistefanidis et al., Computer Networks 2026)",✓,✓,✓,✓
+abbas2024ai,"AI-Driven Data Analytics and Intent-Based Networking for Orchestration and Control of B5G Consumer Electronics Services (Abbas et al., IEEE Trans. Consumer Electronics 2024)",✓,✓,✓,✓
+salmi2026ainative,"AI-Native O-RAN Architectures for 6G: Toward Real-Time Adaptation, Conflict Resolution, and Efficient Resource Management (Salmi et al., IEEE TNSM 2026)",✓,✓,✓,
+wang2024autonomous,"An Autonomous Deployment Mechanism for AI Security Services (Wang, Zhou, Li & Yan, IEEE Access 2024)",✓,✓,✓,
+saiyed2026intelligent,"An Intelligent Intent-Aware System for DDoS Attacks Detection and Mitigation in IoT Networks (Saiyed, Al-Anbagi & Hossain, IEEE IoT-J 2026)",,✓,✓,
+fuad2024intent,"An Intent-based Networks Framework based on Large Language Models (Fuad et al., IEEE NetSoft 2024 – IBN Workshop)",✓,✓,,
+pizzato2024intent,"An intent-based solution for network isolation in Kubernetes (Pizzato, Bringhenti, Sisto & Valenza, IEEE NetSoft/SecSoft 2024)",✓,✓,✓,
+gu2024intent,"An Intent-Based System for Software-Defined Vehicles in 5G Mobile Networks (Gu, Ahn, Hong, Shen & Jeong, ICTC 2024)",✓,✓,✓,
+liu2024intent,"An Intent-Driven Network Security Policy Generation Method (Liu, Chang, Zhang & Meng, ICCC 2024)",,✓,✓,
+li2025antireconnaissance,"Anti-Reconnaissance Routing in Non-Cooperative Networks via Reinforcement Learning (Li et al., IEEE CRESS 2025)",✓,✓,✓,✓
+vilalta2023applying,"Applying Digital Twins to Optical Networks with Cloud-Native SDN Controllers (Vilalta et al., IEEE Communications Magazine 2023)",,,✓,
+khan2021applying,"Applying RouteNet and LSTM to Achieve Network Automation: An Intent-based Networking Approach (Khan, Abbas, Rivera, Muhammad & Song, APNOMS 2021)",✓,✓,✓,✓
+avgerinos2026arm,"ARM: Autonomous Remediation and Management With LLM Agents for Intent-Driven Control (Avgerinos, Ramantas, Alonso & Verikoukis, IEEE IoT-J 2026)",,,✓,✓
+parashar2026aspbased,"ASP-Based Policy Fusion for Vendor-Agnostic Security Orchestration in Hybrid Multi-Cloud (Parashar, Pappu, Suvarna & Sharma, IEEE LANMAN 2026)",✓,✓,✓,✓
+alhaj2026aura,"Aura-Translation: Intent Translation for Autonomous Security Management in O-RAN (Al Haj, Alameddine & Assi, 2026)",✓,✓,,
+santos2025autopgt,"AutoPGT: LLM-Driven Automated Policy Generation for Securing Industrial Control Systems (Santos, Esiner, Tefek, Caesar & Mashima, IEEE SmartGridComm 2025)",✓,✓,,
+maxenti2026autoran,"AutoRAN: Automated and Zero-Touch Open RAN Systems (Maxenti et al., IEEE Trans. Mobile Computing 2026)",✓,✓,✓,✓
+murcia2025bastion,"BASTION: Beyond automated service and security orchestration for next-generation networks (Bernabé Murcia, Zarca & Skármeta, Computer Networks 2025)",✓,✓,✓,
+rivera2023blockchain,"Blockchain and Intent-Based Networking: A Novel Approach to Secure and Accurate Network Policy Implementation (Díaz Rivera et al., 2023)",✓,✓,✓,✓
+haikal2026bridging,"Bridging High-Level Intent and Network Execution: Detecting Violations and Intent Drift Through Low-Level Traffic Analysis (Haikal, Ismail & Hammad, IEEE AIIoT 2026)",,,,✓
+antonakoglou2025camino,"CAMINO: Cloud-native Autonomous Management and Intent-based Orchestrator (Antonakoglou et al., EuCNC/6G Summit 2025)",✓,✓,✓,✓
+venanzi2025collective,"Collective intelligence-based service migration enabling zoom-in functionality within Industry 5.0 (Venanzi et al., Internet of Things 2026)",✓,✓,✓,✓
+iorio2023computing,"Computing Without Borders: The Way Towards Liquid Computing (Iorio, Risso, Palesandro, Camiciotti & Manzalini, IEEE Trans. Cloud Computing 2023)",✓,✓,✓,✓
+alemany2025defining,"Defining Intent-Based Service Management Automation for 6G Multi-Stakeholders Scenarios (Alemany et al., IEEE OJCOMS 2025)",✓,✓,✓,✓
+violos2026detecting,"Detecting application transitions and identifying application types for intent-based network assurance: A machine learning perspective (Violos, Voutsas, Diou & Leivadeas, Computer Networks 2026)",,,,✓
+settanni2024dynamic,"Dynamic Security Provisioning for Cloud-Native Networks: An Intent-Based Approach (Settanni, Zamponi & Basile, IEEE CSR 2024)",✓,✓,✓,
+ditommaso2026edgent,"Edgent: Towards an Agentic AI Framework for eBPF-Based Service Deployment and Orchestration at the Edge (Di Tommaso et al., 2026)",✓,✓,✓,
+tang2025endtoend,"End-to-End Edge AI Service Provisioning Framework in 6G ORAN (Tang et al., IEEE VTC2025-Fall)",✓,✓,✓,✓
+jacobs2025establishing,"Establishing Trust for Using Natural Language for Intent-Based Networking (Jacobs et al., IEEE TNSM 2025)",✓,✓,✓,
+asif2025evaluating,"Evaluating Large Language Models for Optimized Intent Translation and Contradiction Detection Using KNN in IBN (Asif, Khan & Song, IEEE Access 2025)",✓,✓,,
+sun2025experimental,"Experimental demonstration of local AI-Agents for lifecycle management and control automation of optical networks (Sun et al., JOCN 2025)",✓,✓,✓,✓
+wu2025explainable,"Explainable Application Intent for Zero-Touch Networking: An Incorporation of Hypergraph and Transformer (Wu, Zou, Liwang, Ni & Wang, IEEE Trans. Communications 2025)",✓,✓,,
+li2026future,"Future Factories With 6G: Agentic AI and Cyber-Physical Digital Twins (Li et al., IEEE IoT-J 2026)",✓,✓,✓,
+ifland2025genet,"GeNet: A Multimodal LLM-Based Co-Pilot for Network Topology and Configuration (Ifland et al., 2025)",✓,✓,,
+kou2025gia,"GIA: LLM-Enabled Generative Intent Abstraction to Enhance Adaptability for Intent-Driven Networks (Kou, Yang & Gurusamy, IEEE TCCN 2025)",✓,✓,,
+wang2026graphssc,"GraphSSC: An Adaptive Virtual Network Function Orchestration Framework in Zero-Trust Cloud-Edge IoT Networks (Wang et al., IEEE IoT-J 2026)",,✓,,
+habib2026harnessing,"Harnessing the Power of LLMs, Informers and Decision Transformers for Intent-Driven RAN Management in 6G (Habib et al., IEEE TNSE 2026)",✓,✓,✓,
+wang2025lit,"Hierarchical Index Retrieval-Driven Wireless Network Intent Translation With LLM (Wang et al., IEEE Trans. Mobile Computing 2025)",✓,✓,,
+kim2020ibcs,"IBCS: Intent-Based Cloud Services for Security Applications (Kim et al., IEEE Communications Magazine 2020)",✓,✓,✓,
+dzeparoska2024intent,"Intent Assurance using LLMs guided by Intent Drift (Dzeparoska, Tizghadam & Leon-Garcia, 2024)",✓,✓,✓,✓
+zhou2026intentbased,"Intent-Based Automatic Security Enhancement Method Toward Service Function Chain (Zhou, Ji, You, Qiu, Zhao & Xu, IEEE TNSM 2026)",✓,✓,,
+guo2025ian,"Intent-Based Autonomous Network Framework Guided by Large Language Model (Guo et al., IEEE Trans. Automation Science and Engineering 2025)",✓,✓,,
+tzanakaki2025intent,"Intent-based control and management framework for optical transport networks supporting B5G services empowered by large language models [Invited] (Tzanakaki, Anastasopoulos & Alevizaki, JOCN 2025)",✓,✓,✓,
+brodimas2025intent,"Intent-Based Infrastructure and Service Orchestration Using Agentic-AI (Brodimas, Birbas, Kapolos & Denazis, IEEE OJCOMS 2025)",✓,✓,✓,
+shen2026intentbased,"Intent-Based IoT Network Slicing for Smart Healthcare Systems: A Knowledge-Driven Multipath Resource Orchestration Framework (Shen, Zhang, Lee, Quasim & Wang, IEEE IoT Journal 2026)",✓,✓,,
+mekrache2024management,"Intent-Based Management of Next-Generation Networks: an LLM-Centric Approach (Mekrache, Ksentini & Verikoukis, IEEE Network 2024)",✓,✓,✓,
+zheng2025intent,"Intent-Based Multi-Cloud Storage Management Powered by a Fine-Tuned Large Language Model (Zheng, Tao, Qin, Wang & Ma, IEEE Access 2025)",✓,✓,✓,
+singh2021intent,"Intent-Based Network for Data Dissemination in Software-Defined Vehicular Edge Computing (Singh, Aujla & Bali, IEEE T-ITS 2021)",,,✓,
+castanares2024intent,"Intent-based Network Slice Reconfiguration for Elastic Battlefield Communication (Castañares & Tosh, IEEE MILCOM 2024)",,✓,✓,
+martini2023intent,"Intent-based network slicing for SDN vertical services with assurance: Context, design and preliminary experiments (Martini, Gharbaoui & Castoldi, Future Generation Computer Systems 2023)",✓,✓,✓,✓
+ojaghi2026intentbased,"Intent-Based Network Slicing in 6G: Optimization Approach for Conflict Resolution (Ojaghi, Muñoz & Vilalta, IEEE TMC 2026)",,✓,,
+lyu2026intentbased,"Intent-Based Networking Framework for IoMT Communications in Space–Air–Ground-Integrated Systems (Lyu, Basheer & Li, IEEE IoT Journal 2026)",✓,✓,✓,✓
+haqdad2026intentbased,"Intent-Based Networking With Deep Reinforcement Learning for Detecting Decreased Rank Attacks in Low-Power and Lossy IoT Networks (Haqdad et al., IEEE IoT-J 2026)",✓,,,
+ali2026intentbased,"Intent-Based Networking With QoS-Aware Routing in SDN Using AHP-Based AI Prioritization and Optimization (Ali et al., IEEE IoT Journal 2026)",✓,✓,✓,
+nahum2026intentbased,"Intent-Based Radio Scheduler for RAN Slicing: Learning to Deal With Different Network Scenarios (Nahum et al., IEEE Trans. Mobile Computing 2026)",✓,✓,✓,
+orozco2025intent,"Intent-Based Service Provisioning and Closed-Loop Automation for Cobot Service Migration in a Multi-Stakeholder Environment (Orozco et al., 2025)",✓,✓,✓,✓
+iqbal2025intent,"Intent-Driven Access Control List Configuration Based on Large Language Models (Iqbal & Afzaal, AMLDS 2025)",✓,✓,,
+zhang2024intent,"Intent-Driven Closed-Loop Control and Management Framework for 6G Open RAN (Zhang et al., IEEE IoT Journal 2024)",✓,✓,✓,✓
+rallabandi2025intentdriven,"Intent-Driven MVNO Architecture for Cross-Border 5G/6G Networks in Africa: Toward the One Africa Digital Economy (Rallabandi, Cherladine, Mahadasu & Gudla, IEEE CTUS-EMEA 2025)",,✓,✓,
+wang2025confucius,"Intent-Driven Network Management with Multi-Agent LLMs: The Confucius Framework (Wang et al., ACM SIGCOMM 2025)",✓,✓,,
+filinis2024intent,"Intent-driven orchestration of serverless applications in the computing continuum (Filinis et al., Future Generation Computer Systems 2024)",✓,✓,✓,
+ooi2023intent,"Intent-Driven Secure System Design: Methodology and Implementation (Ooi et al., Computers & Security 2023)",✓,✓,,
+chowdhary2022intent,"Intent-Driven Security Policy Management for Software-Defined Systems (INTPOL; Chowdhary, Sabur, Vadnere & Huang, IEEE TNSM 2022)",✓,✓,✓,
+provvedi2026intentllm,"Intent-LLM: A Framework for Automated Network Configuration Through Code Generation (Provvedi, Seidenari, Picano & Fantacci, IEEE TCCN 2026)",✓,✓,,
+jimmington2026intent2vec,"Intent2Vec: Contrastive Learning for Predictive and Interpretable Intent Violation Detection in SDN (Jimmington & Thampi, COMSNETS 2026)",,,,✓
+akbari2025intentcontinuum,"IntentContinuum: Using LLMs to Support Intent-Based Computing Across the Compute Continuum (Akbari, Grundy, Cheema & Toosi, 2025)",✓,,✓,✓
+li2023kano,"Kano: Efficient Cloud Native Network Policy Verification (Li, Hu, Jia, Wang & Li, IEEE TNSM 2023)",,,,✓
+mehmood2025knowledge,"Knowledge-Driven Intent Life-Cycle Management for Cellular Networks (Mehmood, Kralevska & Palma, IEEE TNSM 2025)",✓,✓,✓,✓
+lee2025kubescribe,"KubeScribe: LLM-Driven Automation of Runtime Security Policies in Cloud-Native Environments (Lee & Nam, ICTC 2025)",✓,✓,,
+kim2025kubeteus,"KUBETEUS: An Intelligent Network Policy Generation Framework for Containers (Kim, Park & Lee, IEEE INFOCOM 2025)",✓,✓,✓,
+sun2026large,"Large Language Model-Empowered Resource Allocation in Intent-Driven Wireless Networks (Sun et al., IEEE TCCN 2026)",✓,✓,,
+mongaillard2024large,"Large Language Models for Power Scheduling: A User-Centric Approach (Mongaillard et al., 2024)",✓,✓,,
+lira2025large,"Large Language Models for Zero Touch Network Configuration Management (Lira, Caicedo & da Fonseca, IEEE Communications Magazine 2025)",✓,✓,,
+hossain2026leaddrift,"LEAD-Drift: Real-time and Explainable Intent Drift Detection by Learning a Data-Driven Risk Score (Hossain & Aljoby, IEEE ICC 2026)",,,,✓
+asif2025leveraging,"Leveraging Cognitive Machine Reasoning and NLP for Automated Intent-Based Networking and e2e Service Orchestration (Asif, Khan & Song, IEEE Access 2025)",✓,✓,✓,✓
+adanza2025leveraging,"Leveraging generative AI for intent-based networking operations in network slices (Adanza et al., Computer Networks 2025)",✓,✓,✓,
+fontana2025leveraging,"Leveraging LLM-Powered Intelligent Chatbots for Intent-Based Networking in 5G Modem Reconfiguration (Fontana, Berardi, D'Urso, Sciarrone & Martini, IEEE NetSoft 2025)",✓,✓,✓,✓
+nam2025llmbased,"LLM-Based AI Agent for VNF Deployment in OpenStack Environment (Nam, Van Tu & Hong, IEEE/IFIP NOMS 2025)",✓,✓,✓,
+habib2025llm,"LLM-Based Intent Processing and Network Optimization Using Attention-Based Hierarchical Reinforcement Learning (Habib et al., IEEE WCNC 2025)",✓,✓,✓,
+dzeparoska2023policy,"LLM-based policy generation for intent-based management of applications (Dzeparoska, Lin, Tizghadam & Leon-Garcia, CNSM 2023 AnServApp Workshop)",✓,✓,✓,✓
+shastri2025llmdriven,"LLM-Driven Auto Configuration for Transient IoT Device Collaboration (Shastri et al., ACM/IEEE SEC 2025)",✓,✓,✓,
+mekrache2024llm,"LLM-enabled Intent-driven Service Configuration for Next Generation Networks (Mekrache & Ksentini, IEEE NetSoft 2024)",✓,✓,,
+wang2026confgen,"LLM-Powered Intent-Driven Configuration Generation for Multi-Vendor Networks (Wang et al., IEEE TNSM 2026)",✓,✓,,
+angi2025llnet,"LLNet: An Intent-Driven Approach to Instructing Softwarized Network Devices Using a Small Language Model (Angi, Sacco & Marchetto, IEEE TNSM 2025)",✓,✓,✓,
+chatzistefanidis2024maestro,"MAESTRO: LLM-Driven Collaborative Automation of Intent-Based 6G Networks (Chatzistefanidis, Leone & Nikaein, IEEE Networking Letters 2024)",,✓,✓,✓
+braghin2025mimo,"MIMO: a Framework for Extensible and Flexible Intent-based Workload Meta-Orchestration (Braghin & Nedoshivina, MECC '25)",✓,✓,✓,
+mercian2021mind,"Mind the Semantic Gap: Policy Intent Inference from Network Metadata (Mercian et al., IEEE NetSoft 2021)",,,,
+li2026multiagentic,"Multi-Agentic AI for Conflict-Aware rApp Policy Orchestration in Open RAN (Li, Wu & Simeonidou, University of Bristol)",✓,✓,,
+han2026multillm,"Multi-LLM Cooperation-Based Joint Intent-Driven Network Slicing and Resource Allocation (Han et al., IEEE Wireless Communications Letters 2026)",✓,✓,,
+wang2024netconfeval,"NetConfEval: Can LLMs Facilitate Network Configuration? (Wang et al., Proc. ACM Netw. / CoNEXT 2024)",✓,✓,,
+hossain2025netintent,"NetIntent: Leveraging Large Language Models for End-to-End Intent-Based SDN Automation (Hossain & Aljoby, IEEE OJ-COMS 2025)",✓,✓,✓,✓
+han2025network,"Network CoPilot: Intent-Driven Network Configuration Updating for Service Guarantee (Han et al., IEEE INFOCOM 2025)",✓,✓,,
+wang2026network,"Network Intent Decomposition and Optimization for Energy-Aware Radio Access Network (Wang et al., IEEE TVT 2026)",✓,✓,✓,
+abbas2021network_access,"Network Slice Lifecycle Management for 5G Mobile Networks: An Intent-Based Networking Approach (Abbas, Khan, Afaq & Song, IEEE Access 2021)",✓,✓,✓,✓
+sun2026neurosymbolic,"Neuro-Symbolic Intent-Based Intrusion Detection System for Internet of Medical Things (Sun et al., IEEE IoT-J 2026)",✓,✓,,
+mcnamara2023nlp,"NLP Powered Intent Based Network Management for Private 5G Networks (Mcnamara et al., IEEE Access 2023)",✓,✓,✓,
+mekrache2025oss,"OSS-GPT: An LLM-Powered Intent-Driven Operations Support System for 6G Networks (Mekrache, Ksentini & Verikoukis, IEEE NetSoft 2025)",✓,✓,✓,
+samdaliri2025pace,"PACE: Policy Adaptation for Cybersecurity Events Through Formal Verification of LLM-Generated Firewall Policies (Samdaliri & Yao, IEEE BigData 2025)",,✓,✓,
+abouelseoud2025practical,"Practical Implementation of Intent-Based Networking Using OpenDaylight and Rasa (Abouelseoud & El-Aasser, ICMISI 2025)",✓,✓,✓,
+hussein2025privacy,"Privacy-Preserving Intelligent Intent-Based Network Slicing for IoT Systems (Haj Hussein & Ibnkahla, IEEE IoT Journal 2025)",✓,✓,✓,
+asif2025ribn,"R-IBN: A reinforcement learning-based intent-driven framework for end-to-end service orchestration and optimization (Asif, Khan & Song, Computer Networks 2025)",✓,✓,✓,
+mostafa2026rag,"RAG-Enabled Intent Reasoning for Application-Network Interaction (Mostafa, Abdelaziz, Elbamby & Bennis, EuCNC/6G Summit 2026)",✓,✓,,
+natarajan2025rag,"RAG-inspired Intent-Based Solution for Intelligent Autonomous Networks (Natarajan, Diddigi & Bapat, COMSNETS 2025)",✓,,,
+kou2026safla,"SAFLA: Semantic-Aware Full Lifecycle Assurance for Intent-Driven Networks (Kou, Yang & Gurusamy, IEEE TCCN 2026)",✓,,✓,✓
+ahmad2025scalable,"Scalable AI-driven intent-based vehicle-to-everything communications for secure, low-latency, and energy-efficient smart cities (Ahmad, Ali & Ali, Vehicular Communications 2025)",,✓,,
+feng2025secllm,"SecLLM: Intent-Driven Orchestration of Heterogeneous Security Devices via MCP Function Calling and Retrieval-Augmented Generation (Feng et al., CISAT 2025)",✓,✓,✓,✓
+landeau2023security,"Security-Oriented Network Intent Placement using Particle Swarm Optimization (Landeau, Avgeris, Leivadeas & Lambadaris, CSNet 2023)",✓,✓,,
+manias2024semantic,"Semantic Routing for Enhanced Performance of LLM-Assisted Intent-Based 5G Core Network Management and Orchestration (Manias, Chouman & Shami, IEEE GLOBECOM 2024)",✓,,,
+lingga2024spt,"SPT: Security Policy Translator for Network Security Functions in Cloud-Based Security Services (Lingga, Jeong, Yang & Kim, IEEE TDSC 2024)",✓,✓,✓,
+bensalem2021role,"The Role of Intent-Based Networking in ICT Supply Chains (Bensalem, Dizdarević, Carpio & Jukan, IEEE HPSR 2021)",✓,✓,,
+wu2026toward,"Toward 6G Edge Intelligence: Lightweight LLMs for Intent-Driven Network Automation (Wu et al., IEEE TMC 2026)",✓,✓,,
+njah2023toward,"Toward Intent-Based Network Automation for Smart Environments: A Healthcare 4.0 Use Case (Njah, Leivadeas, Violos & Falkner, IEEE Access 2023)",✓,✓,,
+gharbaoui2025towards,"Towards Intent Assurance: A Traffic Prediction Model for Software-Defined Networks (Gharbaoui, Martini, Berardi & Castoldi, ICIN 2025)",,,✓,✓
+ramchandra2025towards,"Towards Intent Based Network Management: Evaluation of YANG-Based Protocols for Intent Translation (Ramchandra et al., CARS 2025)",,✓,✓,✓
+vantu2024towards,"Towards Intent-based Configuration for Network Function Virtualization using In-context Learning in Large Language Models (Tu, Yoo & Hong, IEEE/IFIP NOMS 2024)",✓,✓,✓,
+brodimas2024towards,"Towards Intent-based Network Management for the 6G System adopting Multimodal Generative AI (Brodimas et al., EuCNC/6G Summit 2024)",✓,✓,,
+manias2024towards_drcn,"Towards Intent-Based Network Management: Large Language Models for Intent Extraction in 5G Core Networks (Manias, Chouman & Shami, DRCN 2024)",✓,,,
+santos2024towards,"Towards Intent-based Scheduling for Performance and Security in Edge-to-Cloud Networks (Santos, Truyen, Baumann, De Turck, Budigiri & Joosen, ICIN 2024)",✓,,✓,
+lawal2024translating,"Translating Natural Language Specifications into Access Control Policies by Leveraging Large Language Models (Lawal et al., 2024)",✓,✓,,
+ma2025uint,"UINT: An intent-based adaptive routing architecture (Ma, Ma & Wu, Computer Networks 2025)",✓,✓,✓,✓
+thamizhiniyan2026unifying,"Unifying the Fragmented Perimeter: A Hybrid Mesh Firewall Architecture for Zero-Trust Enforcement in Heterogeneous Networks (Thamizhiniyan & Maranco, ICADCS 2026)",✓,✓,✓,
+leivadeas2021vnf,"VNF Placement Problem: A Multi-Tenant Intent-Based Networking Approach (Leivadeas & Falkner, ICIN 2021)",✓,✓,✓,
+bhatia2026zerotouch,"Zero-Touch Automation for IACS Security in OT Environments: A Unified Hypervisor Approach (Bhatia, Sharma & Bhowmik, IEEE GSEACT 2026)",,,✓,

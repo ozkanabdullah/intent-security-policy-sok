@@ -216,6 +216,16 @@ These are architectural descriptions. A control structure does not by itself dem
 
 Assurance applies only after a policy is operational. Each study receives one dominant scope. Mechanisms and resolution routes may co-occur.
 
+**Not coded as assurance:**
+
+- Attack or anomaly detection, IDS-style, that responds with a new defense policy without tracking a deployed intent.
+- An intent goal embedded in a reward or optimization objective, with no separate conformance finding. Such studies remain in Enforcement with Continuity = Continuous.
+- Runtime evaluation not tied to a deployed intent, such as generic fault recovery, incident troubleshooting, xApp conflict handling, or key renewal.
+- Checks performed only before activation, or on the intended policy set rather than the deployed state.
+- Metrics or feedback presented to the operator or user, who alone judges conformance.
+- A post-deployment check that is an evaluation performed by the authors, not a system component.
+- Intents inferred from deployed configuration without comparison to a target.
+
 **Reference definitions, not tallied in the paper:**
 
 - A complete corrective loop consists of detection, diagnosis, decision, rollback or remediation, and confirmation.

@@ -9,7 +9,7 @@ This folder contains the study-level Intent Capture coding behind *Proactive, Ro
 
 ## Coverage
 
-The table lists 111 studies: 75 from the general intent-based networking stratum and 36 from the security-oriented stratum. One general study, *Intent-Based Network Slicing in 6G: Optimization Approach for Conflict Resolution* (Ojaghi, Muñoz & Vilalta, IEEE TMC 2026), is omitted because its intent is machine-originated and has no human input channel, so it receives no Capture mechanism. Rows are sorted by paper title.
+Intent Capture begins with a goal expressed by a human and ends with the artifact handed to Translation. The table lists the 111 studies that describe such a step: 75 from the general intent-based networking stratum and 36 from the security-oriented stratum. Rows are sorted by paper title. Stage coverage for every corpus study is listed in [`corpus.csv`](../corpus.csv).
 
 ## Columns
 
