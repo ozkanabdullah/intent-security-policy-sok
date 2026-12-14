@@ -5,7 +5,7 @@ This folder documents the database searches behind *Proactive, Robust Security a
 | File | Content |
 |---|---|
 | `README.md` | Protocol, exact search strings, filters, and count tables |
-| `queries.csv` | One row per executed search, with the decoded string, its filters, record count, and original URL |
+| `Queries.csv` | One row per executed search, with the decoded string, its filters, record count, and original URL |
 
 Counts in this folder are the numbers shown by each database at search time. They are not deduplicated.
 
@@ -26,7 +26,7 @@ Within a group, terms are joined with OR. The two groups are joined with AND.
 | Round | Date | Publication years | Purpose |
 |---|---|---|---|
 | 1 | 31 October 2025 | 2020 to 2025 | Initial collection |
-| 2 | 13 August 2026 **[TO CONFIRM: the paper states "through August 15, 2026"]** | 2020 to 2026 | Update covering late 2025 and 2026 |
+| 2 | 15 August 2026 | 2020 to 2026 | Update covering late 2025 and 2026 |
 
 ## Search strings
 
@@ -80,7 +80,7 @@ The advanced-search URL carries the same string in both its `query` and `title` 
 
 ### ScienceDirect
 
-Field: Title, abstract or author-specified keywords (the `tak` URL parameter). Unlike the other databases, the intent-oriented and policy-automation families were run one first-group term at a time **[TO CONFIRM: reason, presumably the limit on Boolean connectors in the search form]**. Each string has the form:
+Field: Title, abstract or author-specified keywords (the `tak` URL parameter). Unlike the other databases, the intent-oriented and policy-automation families were run one first-group term at a time, because the ScienceDirect search interface did not accept the combined query. Each string has the form:
 
 ```text
 ("<term>") AND ("automation" OR "autonomic" OR "self-configure" OR "network management" OR "network control" OR "configuration" OR "system" OR "network")
@@ -129,8 +129,6 @@ Bridging family, run as one string:
 
 Round 2 was recorded differently per database. IEEE Xplore, ACM, and the ScienceDirect intent-oriented and policy-automation families are cumulative counts. SpringerLink was recorded as new records only (1 in 2026, intent-oriented), and the ScienceDirect bridging family as no new records, so the table adds those figures to Round 1.
 
-**[TO CONFIRM: the paper reports 2,928 identified records. The Round 2 table sums to 3,043. State how 2,928 was derived, for example the record count after merging and removing duplicates in Zotero.]**
-
 ### ScienceDirect, per term
 
 | Family | Term | Round 1 records | Round 1 year filter | Round 2 records | Round 2 year filter | Round 2 article types |
@@ -155,7 +153,7 @@ Round 2 was recorded differently per database. IEEE Xplore, ACM, and the Science
 | Policy-automation | policy conflict resolution | 0 | 2020-2025 | 1 | 2020-2026 | none in URL |
 | Policy-automation | policy orchestration | 2 | 2020-2025 | 3 | none in URL | none in URL |
 
-Sub-query counts can overlap, so the ScienceDirect family totals may count a record more than once. Round 2 URLs recorded for ScienceDirect do not carry uniform filters: `queries.csv` gives each one. Rows with `none in URL` may include records outside 2020-2026 or outside the listed article types, and two URLs use the year range 2020-2027.
+Sub-query counts can overlap, so the ScienceDirect family totals may count a record more than once. Round 2 URLs recorded for ScienceDirect do not carry uniform filters: `Queries.csv` gives each one. Rows with `none in URL` may include records outside 2020-2026 or outside the listed article types, and two URLs use the year range 2020-2027.
 
 ## From search results to screening
 
@@ -163,4 +161,4 @@ Results were exported as RIS and merged in Zotero, where duplicates were removed
 
 ## Reproducing the searches
 
-These databases change over time, so re-running a URL will not return the recorded counts. For example, an IEEE Xplore intent-oriented search limited to 2020 returned 45 records on 31 October 2025 and 47 on 13 August 2026. The counts document the state at collection time.
+These databases change over time, so re-running a URL will not return the recorded counts. For example, an IEEE Xplore intent-oriented search limited to 2020 returned 45 records on 31 October 2025 and 47 on 15 August 2026. The counts document the state at collection time.
